@@ -11,7 +11,7 @@
 	<groupId>cz.objednavky</groupId>
 	<artifactId>order</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name/>
+	<name>order-service</name>
 	<description/>
 	<url/>
 	<licenses>
