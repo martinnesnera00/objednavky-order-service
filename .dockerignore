@@ -1,0 +1,22 @@
+# Výstup buildu z Macu: image si jar sestaví sám
+target/
+
+# Git a nastavení IDE
+.git/
+.gitignore
+.gitattributes
+.idea/
+*.iml
+.vscode/
+
+# Tajemství a systémové soubory
+.env
+.env.*
+.DS_Store
+
+# Nepotřebné pro build
+Dockerfile
+.dockerignore
+HELP.md
+README.md
+mvnw.cmd
