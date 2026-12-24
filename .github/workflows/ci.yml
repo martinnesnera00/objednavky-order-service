@@ -64,6 +64,8 @@ jobs:
         with:
           push: true
           platforms: linux/amd64,linux/arm64
-          tags: ghcr.io/martinnesnera00/objednavky-order-service:${{ github.sha }}
+          tags: |
+            ghcr.io/martinnesnera00/objednavky-order-service:${{ github.sha }}
+            ghcr.io/martinnesnera00/objednavky-order-service:main
           cache-from: type=gha
           cache-to: type=gha,mode=max
